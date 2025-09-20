@@ -1,0 +1,47 @@
+h1,
+h2 {
+  text-align: center;
+}
+.countries-container {
+  display: grid;
+  grid-template-columns: repeat(11, 1fr);
+  gap: 1.5em;
+}
+.countries {
+  grid-column: 1 / span 9;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5em;
+}
+.visited-countries-container {
+  grid-column: 10 / span 2;
+  justify-content: center;
+  align-items: center;
+  background-color: aliceblue;
+}
+.visited-country{
+    /* border:1px solid coral; */
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.filter{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 64px;
+    margin-right: 236px;
+    margin-bottom: 16px;
+    background-color: ghostwhite;
+    padding: 16px;
+    border-radius: 10px;
+}
+.filter-by{
+    padding: 8px;
+    font-size: 1rem;
+    border-radius: 5px;
+    width: 200px;
+}
