@@ -1,8 +1,5 @@
 h3 {
-  width: fit-content;
-}
-h3:hover {
-  text-decoration: underline;
+  text-align: center;
 }
 .country {
   border-radius: 10px;
@@ -14,8 +11,10 @@ h3:hover {
   background-color: azure;
 }
 .country-flag {
-  width: 200px;
-  height: 120px;
+  width: 250px;
+  height: 150px;
+  margin: 0px auto;
+  display: flex;
 }
 
 .button-parent{

@@ -2,7 +2,9 @@ import React, { use, useState } from "react";
 import "./countries.css";
 import Country from "../country/Country";
 import CountryDetails from "../Country-Details/CountryDetails";
-const Countries = ({ countryFetch }) => {
+
+const countryFetch = fetch("https://openapi.programming-hero.com/api/all").then((res) => res.json());
+const Countries = () => {
   const countryData = use(countryFetch);
   const countries = countryData.countries;
 
